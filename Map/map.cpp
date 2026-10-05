@@ -57,3 +57,4 @@ int main() {
 // size         O(1)
 // empty        O(1)
 // https://chatgpt.com/share/6ab76999-981c-83e8-9e05-b07ff31bfc3a
+// https://chatgpt.com/share/6ac3ae72-0028-83ec-8994-0bbb1e509b9f
