@@ -32,7 +32,11 @@ int main() {
     mp.clear();
     cout << "Size of the map after clearing all the elements: " << mp.size();
 }
-// A map stores its keys in a balanced binary search tree.
+// Valid data structures for key in map: int, float, double, char, string, pair, vector, set, custom struct/class if ordering is defined
+// In short, data structures which can be compared either numerically or lexicographically are valid keys in map.
+// Valid data structures for key in unordered map: int, float, double, char, string
+
+// A map stores its keys in a self-balancing binary search tree (red-black tree).
 // An unordered map stores its keys in a hash table.
 // Map:
 // access mp[i] -> O(logn)
